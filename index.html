@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Number Game | Guess the Number</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="header">
+            <h1>THE NUMBER GAME.</h1>
+            <p>A little guessing never hurt anybody.</p>
+        </header>
+
+        <section class="game-card">
+
+            <p class="eyebrow">SYSTEM 001 / NUMBER CHALLENGE</p>
+
+            <h2>Think you can<br>read my mind?</h2>
+
+            <p class="instructions">
+                I'm thinking of a number between 1 and 100.
+                You have five chances to find it.
+            </p>
+
+            <div class="input-area">
+                <label for="guess">YOUR GUESS</label>
+
+                <input
+                    type="number"
+                    id="guess"
+                    placeholder="Enter a number..."
+                    min="1"
+                    max="100"
+                >
+
+                <button id="guess-button">MAKE A GUESS ↗</button>
+            </div>
+
+            <div class="feedback" id="feedback">
+                Waiting for your first guess...
+            </div>
+
+            <div class="game-stats">
+
+                <div>
+                    <span>ATTEMPTS</span>
+                    <p id="attempts">0 / 5</p>
+                </div>
+
+                <div>
+                    <span>GUESSES</span>
+                    <p id="guess-history">None yet</p>
+                </div>
+
+            </div>
+
+            <button id="restart-button">
+                PLAY AGAIN ↻
+            </button>
+
+        </section>
+
+        <footer>
+            <p>MADE WITH CURIOSITY & A LITTLE LUCK.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
